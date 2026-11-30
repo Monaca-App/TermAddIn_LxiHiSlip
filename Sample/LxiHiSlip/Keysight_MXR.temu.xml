@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TermEmulatorProfile Version="1.0">
+  <Channel ChannelId="0" Enabled="true" Name="Sample Keysight_MXR (LxiHiSlip 127.0.0.1:4880)" Mode="TcpServerDevice" ProtocolKey="LxiHiSlip" ShareGlobalMemory="true">
+    <EndpointA PortName="COM10" BaudRate="9600" DataBits="8" Parity="None" StopBits="One" Handshake="None" ListenAddress="127.0.0.1" Port="4880" PipeName="TermEmulatorPipe0" />
+    <EndpointB TargetHost="127.0.0.1" TargetPort="4880" TargetPortName="COM11" TargetBaudRate="9600" />
+    <Framing DelimiterMode="Lf" IdleTimeoutMs="20" FixedFrameLength="8" CustomDelimiterHex="0A" EncodingName="ASCII" DefaultTerminator="\n" DefaultChecksum="None" />
+    <ProtocolOptions>
+      <ProtocolOption Key="BaseDelayMs" Value="5" />
+      <ProtocolOption Key="DefaultStb" Value="16" />
+      <ProtocolOption Key="DualStackIpv6" Value="true" />
+      <ProtocolOption Key="IdnResponse" Value="KEYSIGHT TECHNOLOGIES,MXR608A,MY60000001,11.30" />
+      <ProtocolOption Key="SubAddress" Value="hislip0" />
+    </ProtocolOptions>
+    <Rules>
+      <Rule RuleId="r001" Enabled="true" Name="IDN Query" Priority="10" PatternType="ExactAscii" MatchPattern="*IDN?" CaseSensitive="false" ReplyPayload="KEYSIGHT TECHNOLOGIES,MXR608A,MY60000001,11.30" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />
+      <Rule RuleId="r002" Enabled="true" Name="Vpp Query" Priority="20" PatternType="ContainsAscii" MatchPattern=":MEAS:VPP?" CaseSensitive="false" ReplyPayload="+$RANDF:3.2900,3.3400$E+00" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />
+      <Rule RuleId="r004" Enabled="true" Name="Freq Query" Priority="21" PatternType="ContainsAscii" MatchPattern=":MEAS:FREQ?" CaseSensitive="false" ReplyPayload="+$RANDF:0.999500,1.000500$E+06" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />
+      <Rule RuleId="r005" Enabled="true" Name="Vrms Query" Priority="22" PatternType="ContainsAscii" MatchPattern=":MEAS:VRMS?" CaseSensitive="false" ReplyPayload="+$RANDF:1.1650,1.1800$E+00" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />
+      <Rule RuleId="r003" Enabled="true" Name="Waveform Block" Priority="30" PatternType="ContainsAscii" MatchPattern=":WAV:DATA?" CaseSensitive="false" ReplyPayload="#1801234567" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />
+    </Rules>
+    <FaultInjection Enabled="false" Direction="TxOnly" BaseLatencyMs="20" JitterMs="5" ChunkSplitEnabled="false" ChunkSizeBytes="16" InterChunkGapMs="10" DropTrigger="EveryNPackets" DropEveryN="10" DropPercent="5" CorruptTrigger="EveryNPackets" CorruptKind="InvertLastTwoBytes" CorruptEveryN="10" CorruptPercent="5" DisconnectEveryNPackets="0" DisconnectHoldMs="500" />
+    <PeriodicEmit PeriodicEnabled="false" IntervalMs="2000" PeriodicPayload="+3.300000E+00" PeriodicIsHex="false" AppendChecksum="None" AppendTerminator="true" ScenarioEnabled="false" ScenarioLoop="true" />
+  </Channel>
+</TermEmulatorProfile>

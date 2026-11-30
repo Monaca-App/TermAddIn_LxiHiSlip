@@ -1,0 +1,68 @@
+﻿ターミナルコマンド実行 を禁止した状態で、以下を実行してください
+------------------------------------------------------------------------------------------
+
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+https://www.keysight.com/find/MXR (Keysight Infiniium MXR-Series Programmer's Guide) を元に、
+
+Keysight Technologies Infiniium MXR / EXR オシロスコープ (HiSLIP / TLS) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Keysight_MXR_prompt.md として作成してください
+
+続いて その Keysight_MXR_prompt.md から LxiHiSlip マクロスクリプト を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Keysight_MXR.csv として作成してください
+
+取得回数・サンプリング周期・タイムスタンプ付加の有無をパラメータで指定できるようにしてください。
+
+さらに、上記 Keysight_MXR.csv の全コマンドに対して実機なしで応答・検証できる TermEmulator 用対向シミュレータプロファイルを
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Keysight_MXR.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
+（仮想 LXI アドバタイザ設定、*IDN? および各測定・制御コマンドの応答ルールを含め、LxiMulti の場合は複数チャネルを 1 ファイルに同時定義してください。）
+
+------------------------------------------------------------------------------------------
+
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+https://www.tek.com/en/products/oscilloscopes/5-series-mso (4/5/6 Series MSO Programmer Manual) を元に、
+
+Tektronix 5 Series MSO オシロスコープ (HiSLIP) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Tek_MSO5_prompt.md として作成してください
+
+続いて その Tek_MSO5_prompt.md から LxiHiSlip マクロスクリプト を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Tek_MSO5.csv として作成してください
+
+取得回数・サンプリング周期・タイムスタンプ付加の有無をパラメータで指定できるようにしてください。
+
+さらに、上記 Tek_MSO5.csv の全コマンドに対して実機なしで応答・検証できる TermEmulator 用対向シミュレータプロファイルを
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Tek_MSO5.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
+（仮想 LXI アドバタイザ設定、*IDN? および各測定・制御コマンドの応答ルールを含め、LxiMulti の場合は複数チャネルを 1 ファイルに同時定義してください。）
+
+------------------------------------------------------------------------------------------
+
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+https://www.rohde-schwarz.com/ (R&S FSW User Manual) を元に、
+
+Rohde & Schwarz R&S FSW シグナル・スペクトラムアナライザ (HiSLIP) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\RS_FSW_prompt.md として作成してください
+
+続いて その RS_FSW_prompt.md から LxiHiSlip マクロスクリプト を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\RS_FSW.csv として作成してください
+
+取得回数・サンプリング周期・タイムスタンプ付加の有無をパラメータで指定できるようにしてください。
+
+さらに、上記 RS_FSW.csv の全コマンドに対して実機なしで応答・検証できる TermEmulator 用対向シミュレータプロファイルを
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\RS_FSW.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
+（仮想 LXI アドバタイザ設定、*IDN? および各測定・制御コマンドの応答ルールを含め、LxiMulti の場合は複数チャネルを 1 ファイルに同時定義してください。）
+
+------------------------------------------------------------------------------------------
+
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+https://www.anritsu.com/ (MS2850A Signal Analyzer Operation Manual (Remote Control)) を元に、
+
+アンリツ (Anritsu) MS2850A シグナルアナライザ (HiSLIP) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Anritsu_MS2850A_prompt.md として作成してください
+
+続いて その Anritsu_MS2850A_prompt.md から LxiHiSlip マクロスクリプト を
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Anritsu_MS2850A.csv として作成してください
+
+取得回数・サンプリング周期・タイムスタンプ付加の有無をパラメータで指定できるようにしてください。
+
+さらに、上記 Anritsu_MS2850A.csv の全コマンドに対して実機なしで応答・検証できる TermEmulator 用対向シミュレータプロファイルを
+Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Anritsu_MS2850A.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
+（仮想 LXI アドバタイザ設定、*IDN? および各測定・制御コマンドの応答ルールを含め、LxiMulti の場合は複数チャネルを 1 ファイルに同時定義してください。）
