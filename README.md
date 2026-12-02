@@ -43,12 +43,12 @@ VXI-11 の後継規格である **HiSLIP（TCP ポート `4880`・同期／非�
 
 ## 🖥️ GUI 画面の構成と操作方法
 
-TermAddIn メイン画面の **[通信モード(M)]** で **$(System.Collections.Hashtable.Mode)** を選択し、 **[通信ポート(C)] ➔ [プロパティ(P)]** を開くと、本エクステンション専用の **「LXI HiSLIP」タブ** が表示されます。
+TermAddIn メイン画面の **[通信モード(M)]** で **LXI HiSLIP (TCP 4880 / TLS 2.0)** を選択し、 **[通信ポート(C)] ➔ [プロパティ(P)]** を開くと、本エクステンション専用の **「LXI HiSLIP」タブ** が表示されます。
 
 ![TermAddIn_LxiHiSlip 通信設定画面](./Manual/LxiHiSlip/images/term_properties_lxihislip.svg)
 
-* **HiSLIP 接続・TLS 2.0 設定**: 計測器の IP アドレス（IPv4 / IPv6 対応）、ポート番号（既定 `4880`）、サブアドレス（例: `hislip0`）、TLS 有効化・証明書検証オプションを設定します。
-* **高速・排他制御**: オーバーラップ動作・タイムアウト・ロック設定を画面上で調整して `[OK]` で保存します。
+* **HiSLIP 接続・TLS 2.0 設定**: 計測器のホスト／IP アドレス（IPv4 / IPv6 対応）、ポート番号（既定 `4880`）、IP 優先モード、サブアドレス（既定 `hislip0`）、タイムアウト（既定 `5000` ms）、および「TLS 2.0 暗号化を有効にする」を設定します。
+* **TLS 2.0 / 排他制御**: TLS 有効時は OS 標準の証明書検証（`SslPolicyErrors.None`）が適用されます。排他ロック・トリガ等は接続後に `LxiHiSlip_Lock`・`LxiHiSlip_Trigger` コマンドで制御します。
 * **詳細マニュアル**: 各設定項目の詳細および TermEmulator 仮想機器連携手順は、 **[LxiHiSlip アドイン取扱説明書](./Manual/LxiHiSlip/LxiHiSlip取扱説明書.Md)** を参照してください。
 
 ---
