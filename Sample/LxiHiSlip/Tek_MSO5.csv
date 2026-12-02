@@ -48,7 +48,6 @@ COMMAND, "HSL_MSO5_MEAS_FREQ", "RESULT_DATA"
 COMMAND, "HSL_MSO5_READ_WAVE_BIN"
 ,PARAM, "CHANNEL", List, "波形チャネル", "CH1", "CH2", "CH3", "CH4"
 ,PARAM, "OUT_FILE", Text, "保存先バイナリファイル", "waveform.bin"
-,PARAM, "BYTE_LEN", Work, "取得バイト数", "0"
 ,SEQUENCE, 10, LxiHiSlip_Send, "DATA:SOURCE $CHANNEL$;CURVE?"
 ,SEQUENCE, 20, LxiHiSlip_ReadBlock, "$OUT_FILE$", 10000
 ,SEQUENCE, 30, Exit

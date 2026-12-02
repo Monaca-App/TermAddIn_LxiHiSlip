@@ -1,7 +1,7 @@
 ﻿ターミナルコマンド実行 を禁止した状態で、以下を実行してください
 ------------------------------------------------------------------------------------------
 
-Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LXI\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
 https://www.keysight.com/find/MXR (Keysight Infiniium MXR-Series Programmer's Guide) を元に、
 
 Keysight Technologies Infiniium MXR / EXR オシロスコープ (HiSLIP / TLS) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を
@@ -18,7 +18,7 @@ Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Keysight_MXR.temu.xml (TermEm
 
 ------------------------------------------------------------------------------------------
 
-Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LXI\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
 https://www.tek.com/en/products/oscilloscopes/5-series-mso (4/5/6 Series MSO Programmer Manual) を元に、
 
 Tektronix 5 Series MSO オシロスコープ (HiSLIP) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を
@@ -35,7 +35,7 @@ Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\Tek_MSO5.temu.xml (TermEmulat
 
 ------------------------------------------------------------------------------------------
 
-Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LXI\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
 https://www.rohde-schwarz.com/ (R&S FSW User Manual) を元に、
 
 Rohde & Schwarz R&S FSW シグナル・スペクトラムアナライザ (HiSLIP) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を
@@ -52,7 +52,7 @@ Apr\Term\ExtAnalysis\TermAnalysis.LxiHiSlip\Sample\RS_FSW.temu.xml (TermEmulator
 
 ------------------------------------------------------------------------------------------
 
-Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LXI\LxiHiSlip\LxiHiSlip取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
 https://www.anritsu.com/ (MS2850A Signal Analyzer Operation Manual (Remote Control)) を元に、
 
 アンリツ (Anritsu) MS2850A シグナルアナライザ (HiSLIP) 用の LxiHiSlip マクロスクリプト自動生成 AI指示書を

@@ -50,7 +50,6 @@ COMMAND, "HSL_MXR_READ_WAVE_BIN"
 ,PARAM, "CHANNEL", List, "波形チャネル", "CHAN1", "CHAN2", "CHAN3", "CHAN4"
 ,PARAM, "WAV_FORM", List, "波形形式", "BYTE", "WORD"
 ,PARAM, "OUT_FILE", Text, "保存先バイナリファイル", "waveform.bin"
-,PARAM, "BYTE_LEN", Work, "取得バイト数", "0"
 ,SEQUENCE, 10, LxiHiSlip_Send, ":WAV:SOUR $CHANNEL$;:WAV:FORM $WAV_FORM$;:WAV:DATA?"
 ,SEQUENCE, 20, LxiHiSlip_ReadBlock, "$OUT_FILE$", 10000
 ,SEQUENCE, 30, Exit

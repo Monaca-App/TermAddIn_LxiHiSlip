@@ -20,7 +20,7 @@
 VXI-11 の後継規格である **HiSLIP（TCP ポート `4880`・同期／非同期 2 チャネル構成）** および LXI 1.6 準拠の **HiSLIP 2.0 TLS 暗号化（`StartTLS` / `SslStream`）** を Pure C# で実装し、NI-VISA なしで最新世代の高速オシロスコープ・スペクトラムアナライザ等との大容量波形転送、非同期 SRQ・ステータス監視、および厳格な排他／共有ロック制御を実現します。
 
 > [!NOTE]
-> **提供ステータスおよび利用前提（実装済み・リリース版）**  
+> **利用前提およびライセンス体系**  
 > 本エクステンションは [TermAddIn 本体](https://github.com/Monaca-App/TermAddIn) 上で動作する選択購入型の独立エクステンションとして提供しています。  
 > ライセンスは **`TermAddIn_LxiHiSlip` 個別ライセンス（一括 ¥49,000 / 月額 ¥4,400 / 週額 ¥1,500・税別）** です（ライセンス未配置時は 10 分間の期間限定試用モードで動作します）。
 
@@ -33,7 +33,7 @@ VXI-11 の後継規格である **HiSLIP（TCP ポート `4880`・同期／非�
 2. **LXI 1.6 準拠の HiSLIP 2.0 TLS 暗号化通信に対応**
    * `.NET` 標準の `System.Net.Security.SslStream` を用いた `StartTLS` 交渉をオプションサポートし、セキュリティ要件の厳しい企業ネットワーク・検査ラインでも暗号化計測通信を行えます（プロパティ画面または `LxiHiSlip_Mode` 第 3 引数で設定）。
 3. **大容量波形転送 ＆ 非同期チャネルによる高応答制御**
-   * `Data` / `DataEnd` メッセージと IEEE 488.2 バイナリブロック解析により高速に大容量波形データを取得可能。さらに非同期チャネル経由で **`AsyncDeviceClear` / `AsyncStatusQuery` / `AsyncLock` / `Trigger`** をブロックなく実行できます。
+   * `Data` / `DataEnd` メッセージと IEEE 488.2 バイナリブロック解析により高速に大容量波形データを取得可能。さらに非同期チャネル経由で **`AsyncDeviceClear` / `AsyncStatusQuery` / `AsyncLock`** をブロックなく実行でき、同期チャネルの **`Trigger`** によるプロトコルレベル計測トリガ送出にも対応しています。
 4. **IPv4 / IPv6 デュアルスタック ＆ 共通基盤 `TermAnalysis.Lxi.Core` 標準同梱**
    * 共通基盤 `TermAnalysis.Lxi.Core`（無償同梱）により、IPv4 / IPv6 統一プロパティ UI（`TLS 2.0 暗号化を有効にする` チェックボックス付き）、IEEE 488.2 バイナリブロック解析、セッション管理を標準利用できます。
 5. **生成 AI プロンプト ＆ `TermEmulator` 仮想スレーブ連携**
@@ -52,6 +52,7 @@ TermAddIn メイン画面の **[通信モード(M)]** で **LXI HiSLIP (TCP 4880
 * **詳細マニュアル**: 各設定項目の詳細および TermEmulator 仮想機器連携手順は、 **[LxiHiSlip アドイン取扱説明書](./Manual/LxiHiSlip/LxiHiSlip取扱説明書.Md)** を参照してください。
 
 ---
+
 ## 🔌 提供コマンド一覧（`LxiHiSlip_*`）
 
 | コマンド名 | 主な役割・用途 |
@@ -59,7 +60,7 @@ TermAddIn メイン画面の **[通信モード(M)]** で **LXI HiSLIP (TCP 4880
 | **`LxiHiSlip_Open`** | ライセンス検証後、指定 IP・ポート（既定 `4880`）・サブアドレス（既定 `hislip0`）へ同期／非同期 2 チャネル接続 |
 | **`LxiHiSlip_Close`** | 接続中の HiSLIP 同期・非同期セッションを正常切断・解放 |
 | **`LxiHiSlip_Mode`** | タイムアウト・TLS 2.0 暗号化の有効／無効・送信終端設定等を動的変更 |
-| **`LxiHiSlip_Send`** | `DataEnd` によるコマンド文字列の非同期送信（変数展開対応） |
+| **`LxiHiSlip_Send`** | `DataEnd` によるコマンド文字列の送信（変数展開対応） |
 | **`LxiHiSlip_Receive`** | 送信を伴わず 1 メッセージ受信し、結果セルおよび共通受信ワークバッファへ格納 |
 | **`LxiHiSlip_Query`** | コマンド送信＋応答受信を一括実行し、結果セル・共通ワークバッファ・指定変数へ格納 |
 | **`LxiHiSlip_ReadBlock`** | IEEE 488.2 バイナリブロック（大容量波形・画面キャプチャ等）を高速受信・ファイル保存 |
@@ -72,7 +73,7 @@ TermAddIn メイン画面の **[通信モード(M)]** で **LXI HiSLIP (TCP 4880
 
 ## 📦 同梱サンプル資材（`Sample/LxiHiSlip/`）
 
-実機なしで即座に動作確認できる **4 点セット（Shift-JIS CSV マクロ・ActiveX ボタン付き Excel ブック・TermEmulator プロファイル・AI 自動生成プロンプト）** を全 4 機種分、および生成手順をまとめた指示書を **`Sample/LxiHiSlip/`** に同梱しています（インストール時は `C:\Program Files (x86)\Monaca_App_Store\Monaca Sample\LxiHiSlip\` へ配置されます）。
+実機なしで即座に動作確認できる **4 点セット（Shift-JIS CSV マクロ・ActiveX ボタン付き Excel ブック・TermEmulator プロファイル・AI 自動生成プロンプト）** を全 4 機種分、および生成手順をまとめた指示書を **`Sample/LxiHiSlip/`** に同梱しています（インストール時は `C:\Program Files (x86)\Monaca_App_Store\Monaca Sample\TermAddIn\LXI\LxiHiSlip\` へ配置されます）。
 
 | 対象機種 | サンプルマクロ（CSV） | Excel サンプルブック | TermEmulator プロファイル | AI 自動生成プロンプト |
 | :--- | :--- | :--- | :--- | :--- |
