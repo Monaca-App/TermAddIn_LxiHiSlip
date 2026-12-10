@@ -1,6 +1,6 @@
 ; ==============================================================================
 ; Term Macro Script (LxiHiSlip)
-; 生成AI: Antigravity (Gemini)
+; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
 ; 対象機器: Tektronix 5 Series MSO オシロスコープ
 ; 準拠マニュアル: 5 Series MSO Programmer Manual (https://www.tek.com/)
 ; ==============================================================================
@@ -12,6 +12,7 @@ COMMAND, "HSL_MSO5_INIT"
 ,PARAM, "SUBADDR", List, "サブアドレス", "hislip0", "hislip1"
 ,PARAM, "ALIAS", List, "セッションエイリアス", "default"
 ,PARAM, "INIT_CMD", List, "初期化コマンド", "*CLS;HEADER OFF", "*RST;*CLS;HEADER OFF"
+
 ,SEQUENCE, 10, LxiHiSlip_Open, "$IP$", $PORT$, "$SUBADDR$", "$ALIAS$"
 ,SEQUENCE, 20, LxiHiSlip_Send, "$INIT_CMD$"
 ,SEQUENCE, 30, Exit
@@ -24,6 +25,7 @@ COMMAND, "HSL_MSO5_MEAS_FREQ", "RESULT_DATA"
 ,PARAM, "RESULT_DATA", Range, "測定データ結果", ""
 ,PARAM, "RAW_VAL", Work, "受信ワーク値", ""
 ,PARAM, "LOOP_CNT", Work, "ループカウンタ", "0"
+
 ,SEQUENCE, 10, Time_Stamp, $TIMESTAMP_EN$
 ,SEQUENCE, 20, LxiHiSlip_Send, "MEASUREMENT:ADDMEAS $MEAS_ITEM$"
 ,SEQUENCE, 30, Param_Set, "HSL_MSO5_MEAS_FREQ", "0", "LOOP_CNT"
@@ -48,11 +50,13 @@ COMMAND, "HSL_MSO5_MEAS_FREQ", "RESULT_DATA"
 COMMAND, "HSL_MSO5_READ_WAVE_BIN"
 ,PARAM, "CHANNEL", List, "波形チャネル", "CH1", "CH2", "CH3", "CH4"
 ,PARAM, "OUT_FILE", Text, "保存先バイナリファイル", "waveform.bin"
+
 ,SEQUENCE, 10, LxiHiSlip_Send, "DATA:SOURCE $CHANNEL$;CURVE?"
 ,SEQUENCE, 20, LxiHiSlip_ReadBlock, "$OUT_FILE$", 10000
 ,SEQUENCE, 30, Exit
 
 COMMAND, "HSL_MSO5_CLOSE"
 ,PARAM, "ALIAS", List, "切断エイリアス", "", "default", "ALL"
+
 ,SEQUENCE, 10, LxiHiSlip_Close, "$ALIAS$"
 ,SEQUENCE, 20, Exit
