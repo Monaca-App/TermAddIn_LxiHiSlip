@@ -37,7 +37,7 @@ VXI-11 の後継規格である **HiSLIP（TCP ポート `4880`・同期／非�
 4. **IPv4 / IPv6 デュアルスタック ＆ 共通基盤 `TermAnalysis.Lxi.Core` 標準同梱**
    * 共通基盤 `TermAnalysis.Lxi.Core`（無償同梱）により、IPv4 / IPv6 統一プロパティ UI（`TLS 2.0 暗号化を有効にする` チェックボックス付き）、IEEE 488.2 バイナリブロック解析、セッション管理を標準利用できます。
 5. **生成 AI プロンプト ＆ `TermEmulator` 仮想スレーブ連携**
-   * 計測器仕様書 PDF からのコマンド定義 CSV 自動生成 **生成 AI プロンプト（`*_prompt.md`）** に加え、 **サンプル CSV（`*.csv`）・ActiveX ボタン付き Excel サンプルブック（`*.xlsx`）・TermEmulator 用プロファイル（`*.temu.xml`）の 4 点セット（全 4 機種）** を標準同梱しています。 **[TermEmulator](https://github.com/Monaca-App/TermEmulator)** の `LxiHiSlip` 仮想スレーブ（`TermAddIn_LxiHiSlip.License` 相互共用）により、実機なしで基本 SCPI 応答を検証できます。
+   * 計測器仕様書 PDF からのコマンド定義 CSV 自動生成 **生成 AI プロンプト（`*_prompt.md`）** に加え、 **サンプル CSV（`*.csv`）・実行ボタン付き Excel サンプルブック（`*.xlsx`・ActiveX 非依存）・TermEmulator 用プロファイル（`*.temu.xml`）の 4 点セット（全 4 機種）** を標準同梱しています。 **[TermEmulator](https://github.com/Monaca-App/TermEmulator)** の `LxiHiSlip` 仮想スレーブ（`TermAddIn_LxiHiSlip.License` 相互共用）により、実機なしで基本 SCPI 応答を検証できます。
 
 ---
 
@@ -73,7 +73,7 @@ TermAddIn メイン画面の **[通信モード(M)]** で **LXI HiSLIP (TCP 4880
 
 ## 📦 同梱サンプル資材（`Sample/LxiHiSlip/`）
 
-実機なしで即座に動作確認できる **4 点セット（Shift-JIS CSV マクロ・ActiveX ボタン付き Excel ブック・TermEmulator プロファイル・AI 自動生成プロンプト）** を全 4 機種分、および生成手順をまとめた指示書を **`Sample/LxiHiSlip/`** に同梱しています（インストール時は `C:\Program Files (x86)\Monaca_App_Store\Monaca Sample\TermAddIn\LXI\LxiHiSlip\` へ配置されます）。
+実機なしで即座に動作確認できる **4 点セット（Shift-JIS CSV マクロ・実行ボタン付き Excel ブック（ActiveX 非依存）・TermEmulator プロファイル・AI 自動生成プロンプト）** を全 4 機種分、および生成手順をまとめた指示書を **`Sample/LxiHiSlip/`** に同梱しています（インストール時は `C:\Program Files (x86)\Monaca_App_Store\Monaca Sample\TermAddIn\LXI\LxiHiSlip\` へ配置されます）。
 
 | 対象機種 | サンプルマクロ（CSV） | Excel サンプルブック | TermEmulator プロファイル | AI 自動生成プロンプト |
 | :--- | :--- | :--- | :--- | :--- |
